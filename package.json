@@ -4,7 +4,7 @@
   "private": true,
   "description": "Docker image for OpenChamber with daily Drone CI publishing",
   "devDependencies": {
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/github": "^12.0.6",
     "@semantic-release/release-notes-generator": "^14.0.0",
     "semantic-release": "^25.0.0"
