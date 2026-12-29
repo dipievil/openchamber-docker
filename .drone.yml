@@ -49,7 +49,7 @@ trigger:
 
 steps:
   - name: release
-    image: oven/bun:1
+    image: node:26
     environment:
       GITHUB_TOKEN:
         from_secret: GITHUB_PAT
@@ -61,5 +61,5 @@ steps:
       - apt-get update -qq && apt-get install -y -qq git
       - git config --global user.email "$GITHUB_EMAIL"
       - git config --global user.name "$GITHUB_NAME"
-      - bun install --ignore-scripts
-      - bun x semantic-release
+      - npm install --ignore-scripts
+      - npx semantic-release
